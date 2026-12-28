@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/entrance.svg" width="100%" alt="A castle at night under floating candles. I solemnly swear that I am up to no good. Sri Geetanjali Kota, a developer exploring the magic of AI, software engineering and intelligent systems.">
+<img src="./assets/entrance.svg" width="100%" alt="A castle at night under floating candles. I solemnly swear that I am up to no good. Sri Geetanjali Kota, exploring the magic of AI, software engineering and intelligent systems.">
 </p>
 
 <h3 align="center"><img src="./assets/chapter-1.svg" width="100%" alt="Chapter One: The Wizard Behind the Wand"></h3>
